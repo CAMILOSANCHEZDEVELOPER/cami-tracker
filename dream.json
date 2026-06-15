@@ -1,0 +1,38 @@
+{
+  "day": "2026-06-14",
+  "generatedAt": "2026-06-14 22:19",
+  "nextAt": "2026-06-15 07:00",
+  "items": [
+    {
+      "title": "Equivalente-API vs lo que pagas",
+      "detail": "Si tu uso-equivalente supera la suscripcion, te esta rindiendo.",
+      "icon": "📊"
+    },
+    {
+      "title": "Aisla analisis pesados en Hermes",
+      "detail": "Usa el toggle de IA y deja a Hermes (local) el trabajo de datos.",
+      "icon": "🦙"
+    },
+    {
+      "title": "Revisa Conexiones por proyecto",
+      "detail": "Mira que tienes enchufado y enchufa lo que falte (MCPs, DB).",
+      "icon": "🔌"
+    },
+    {
+      "title": "Haz un /code-review de tu rama",
+      "detail": "Antes de cerrar el dia, una revision rapida atrapa bugs baratos.",
+      "icon": "🔎"
+    },
+    {
+      "title": "Respalda tu base y memorias",
+      "detail": "Un backup hoy te evita un mal dia manana.",
+      "icon": "💾"
+    },
+    {
+      "title": "Cuida tu racha (5 dias)",
+      "detail": "Entra hoy aunque sea una consulta corta y no la rompas.",
+      "icon": "🔥"
+    }
+  ],
+  "source": "auto"
+}

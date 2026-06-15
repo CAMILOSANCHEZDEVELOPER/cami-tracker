@@ -1,0 +1,43 @@
+==================================================================
+  CENTRO DE TOKENS + GRAPHIFY   ·   Guia rapida
+==================================================================
+
+QUE ES  (todo en UNA sola pagina: http://localhost:8099)
+  - 💰 Modelos & Ahorro: tabla por modelo (Opus 4.8/4.7, Sonnet,
+    Haiku, Fable 5) ANTES vs DESPUES de graphify. Fable 5 = GRATIS
+    mientras dure su promo (ajusta la fecha en la pestana).
+  - 📊 Tokens: consumo real por proyecto/modelo/dia/sesion, USD y COP.
+  - 🕸️ Graphify: el grafo del codigo (moderno, interactivo) + TODOS
+    los comandos de ayuda en espanol con boton de copiar.
+  - 🧠 Estrategia: como ahorrar mas sin perder calidad.
+
+Privacidad: solo cuenta tokens (modelo, fecha, proyecto, sesion).
+NO lee el contenido de tus conversaciones. No envia nada a nadie.
+
+------------------------------------------------------------------
+USO  (doble clic)
+  Iniciar TODO.bat ............ levanta todo y abre el navegador.
+  Iniciar Tokens.bat ......... http://localhost:8099  (tokens+grafo)
+  Detener Tokens.bat
+  Reiniciar Tokens.bat
+
+  Iniciar Grafo.bat .......... http://localhost:8090/graph.html
+                               (visor del grafo aparte; opcional,
+                                ya viene embebido en la pestana
+                                Graphify del 8099)
+  Detener / Reiniciar Grafo.bat
+  Reconstruir Grafo (graphify).bat .. re-extrae el grafo del codigo
+
+------------------------------------------------------------------
+HACERLO PUBLICO
+  Publicar en Red Local.bat ........ accesible en tu WiFi
+        (http://TU-IP:8099 desde el celular u otro PC)
+  Publicar en Internet (Cloudflare).bat .. URL publica https://...
+        Requiere: winget install cloudflare.cloudflared
+        Te genera una CLAVE; abre la URL como  ...?key=TU_CLAVE
+  *** Publicar expone tus datos de tokens y el grafo. Comparte la
+      URL + clave solo con quien confies. ***
+
+PUERTOS:  Tokens+Graphify = 8099   ·   Grafo aparte = 8090
+REQUISITOS:  Python (ya lo tienes).  Grafo: graphify (uv tool install graphifyy)
+==================================================================

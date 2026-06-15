@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+
+# Config with sensitive data
+tracker_config.json
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+
+# Backup files
+*_backup.py
+
+# Cloudflare tunnel
+cf-tunnel.*
+
+# Token tracker subdirectory cache
+token-tracker/__pycache__/
